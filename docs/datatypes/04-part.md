@@ -17,3 +17,6 @@ The following attributes are required:
 - Material
 - Model
 - Collision Geometry
+
+Additionally optional parameters can be specified:
+- Function Script
